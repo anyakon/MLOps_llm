@@ -1,0 +1,20 @@
+{
+  "cpu": "Intel Core i5-1035G1, 4 cores / 8 threads, 1.00 GHz",
+  "ram_gb": 7.7,
+  "gpu": "NVIDIA GeForce MX350, 2048 MiB, not used",
+  "driver": "511.69",
+  "engine": "llama.cpp llama-server",
+  "engine_version": "1.1.1-dev (build 12977, commit 1579b0254)",
+  "build": "llama-b12977-bin-win-cpu-x64",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "files": {
+    "Q4_K_M": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "Q8_0": "qwen2.5-0.5b-instruct-q8_0.gguf"
+  },
+  "temperature": 0,
+  "ctx": 8192,
+  "threads": 4,
+  "slots": 3,
+  "ngl": 0,
+  "flash_attn": "on"
+}
